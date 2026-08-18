@@ -1,3 +1,5 @@
+
+
 # React-Markdown-Plus &middot; [![Build Status](https://travis-ci.org/ChouUn/react-markdown-plus.svg?branch=master)](https://travis-ci.org/ChouUn/react-markdown-plus) [![npm version](https://img.shields.io/npm/v/react-markdown-plus.svg?style=flat)](https://www.npmjs.com/package/react-markdown-plus)
 
 ## Installation
@@ -52,7 +54,7 @@ After Render:
   * [x] convert asciimath to TeX
   * [x] import KaTeX css
 * [ ] diagrams
-  * [ ] [Sequance diagrams](http://knsv.github.io/mermaid/#sequence-diagrams)
+  * [ ] [Sequence diagrams](http://knsv.github.io/mermaid/#sequence-diagrams)
   * [ ] [Flowchart](http://knsv.github.io/mermaid/#flowcharts-basic-syntax)
   * [ ] [Gant diagrams](http://knsv.github.io/mermaid/#gant-diagrams)
 * [ ] custom container
@@ -65,4 +67,3 @@ After Render:
 [exam2]:  https://github.com/ChouUn/react-markdown-plus/blob/master/img/exam2.png?raw=true
 [exam3]:  https://github.com/ChouUn/react-markdown-plus/blob/master/img/exam3.png?raw=true
 [exam4]:  https://github.com/ChouUn/react-markdown-plus/blob/master/img/exam4.png?raw=true
-
